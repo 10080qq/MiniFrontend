@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<资源>
+    <字符串 名称="app_name">迷你前端</字符串>
+    <字符串 名称=“扫描提示”>请把游戏放进 /sdcard/ROMs/对应平台文件夹\n例如 /sdcard/ROMs/PSP/xxx.iso</字符串>
+    <字符串 名称=no_emu>未安装对应模拟器</字符串>
+</资源>
