@@ -1,2 +1,2 @@
-rootProject.name =“MiniFrontend”
-包含(":app")
+rootProject.name = "MiniFrontend"
+include(":app")
