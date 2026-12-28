@@ -1,4 +1,4 @@
-插件 {
-id("com.android.application") 版本 "8.5.0" 申请 错误
-id("org.jetbrains.kotlin.android") 版本 "1.9.24" 申请 错误
+plugins {
+    id("com.android.application") version "8.5.0" apply false
+    id("org.jetbrains.kotlin.android") version "1.9.22" apply false
 }
