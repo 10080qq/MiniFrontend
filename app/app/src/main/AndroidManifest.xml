@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<显现 xmlns:android="http://schemas.android.com/apk/res/android">
+    <使用许可android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <使用许可android:name=android.permission.READ_MEDIA_IMAGES/>
+    <查询>
+        <包 android:name=org.ppsspp.ppsspp/>
+        <包 android:name="me.巨型.甜瓜"/>
+        <包 android:name=com.retroarch/>
+        <包 android:name="org.mgba.mgba"/>
+    </查询>
+    <应用
+        android：允许备份=“真实”
+        android:标签="@string/app_name"
+        android:theme="@style/Theme.AppCompat.NoActionBar">
+        <活动 android:name=".MainActivity" android:exported=“真实”>
+            <意图过滤器>
+                <行动 android:name="android.intent.action.MAIN"/>
+                <类别 android:name=android.intent.category.LAUNCHER/>
+            </intent-filter>
+        </活动>
+    </应用>
+</显现>
